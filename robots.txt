@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://yerushalmi-asli.co.il/sitemap.xml
